@@ -1,0 +1,205 @@
+import Foundation
+
+/// Top 15 MLB legends at each of the 10 roster positions (ratings on an 85–100 scale).
+enum LegendsData {
+    static let all: [Legend] = catchers + first + second + third + short
+        + left + center + right + dh + startingPitchers + closers
+
+    static let catchers: [Legend] = [
+        Legend(name: "Johnny Bench", pos: .c, rating: 98, era: "1967–1983", accolade: "2× MVP · 10× Gold Glove"),
+        Legend(name: "Yogi Berra", pos: .c, rating: 97, era: "1946–1965", accolade: "3× MVP · 10× Champion"),
+        Legend(name: "Iván Rodríguez", pos: .c, rating: 96, era: "1991–2011", accolade: "MVP · 13× Gold Glove"),
+        Legend(name: "Mike Piazza", pos: .c, rating: 95, era: "1992–2007", accolade: "Best-hitting catcher ever"),
+        Legend(name: "Gary Carter", pos: .c, rating: 93, era: "1974–1992", accolade: "Champion · 11× All-Star"),
+        Legend(name: "Carlton Fisk", pos: .c, rating: 93, era: "1969–1993", accolade: "11× All-Star · iconic HR"),
+        Legend(name: "Roy Campanella", pos: .c, rating: 93, era: "1948–1957", accolade: "3× MVP"),
+        Legend(name: "Bill Dickey", pos: .c, rating: 92, era: "1928–1946", accolade: "8× Champion"),
+        Legend(name: "Buster Posey", pos: .c, rating: 92, era: "2009–2021", accolade: "MVP · 3× Champion"),
+        Legend(name: "Gabby Hartnett", pos: .c, rating: 90, era: "1922–1941", accolade: "MVP · 6× All-Star"),
+        Legend(name: "Mickey Cochrane", pos: .c, rating: 90, era: "1925–1937", accolade: "2× MVP"),
+        Legend(name: "Joe Mauer", pos: .c, rating: 90, era: "2004–2018", accolade: "MVP · 3× batting champ"),
+        Legend(name: "Thurman Munson", pos: .c, rating: 89, era: "1969–1979", accolade: "MVP · Rookie of the Year"),
+        Legend(name: "Ernie Lombardi", pos: .c, rating: 88, era: "1931–1947", accolade: "2× batting champ"),
+        Legend(name: "Ted Simmons", pos: .c, rating: 87, era: "1968–1988", accolade: "8× All-Star"),
+    ]
+
+    static let first: [Legend] = [
+        Legend(name: "Lou Gehrig", pos: .b1, rating: 100, era: "1923–1939", accolade: "2× MVP · Iron Horse"),
+        Legend(name: "Albert Pujols", pos: .b1, rating: 98, era: "2001–2022", accolade: "3× MVP · 700+ HR"),
+        Legend(name: "Jimmie Foxx", pos: .b1, rating: 97, era: "1925–1945", accolade: "3× MVP"),
+        Legend(name: "Willie McCovey", pos: .b1, rating: 94, era: "1959–1980", accolade: "MVP · 521 HR"),
+        Legend(name: "Frank Thomas", pos: .b1, rating: 94, era: "1990–2008", accolade: "2× MVP"),
+        Legend(name: "Miguel Cabrera", pos: .b1, rating: 94, era: "2003–2023", accolade: "2× MVP · Triple Crown"),
+        Legend(name: "Jeff Bagwell", pos: .b1, rating: 93, era: "1991–2005", accolade: "MVP · Rookie of the Year"),
+        Legend(name: "Eddie Murray", pos: .b1, rating: 92, era: "1977–1997", accolade: "500 HR · 3000 hits"),
+        Legend(name: "Hank Greenberg", pos: .b1, rating: 92, era: "1930–1947", accolade: "2× MVP"),
+        Legend(name: "Willie Stargell", pos: .b1, rating: 91, era: "1962–1982", accolade: "MVP · Champion"),
+        Legend(name: "Harmon Killebrew", pos: .b1, rating: 91, era: "1954–1975", accolade: "MVP · 573 HR"),
+        Legend(name: "Mark McGwire", pos: .b1, rating: 90, era: "1986–2001", accolade: "70-HR season"),
+        Legend(name: "Rafael Palmeiro", pos: .b1, rating: 88, era: "1986–2005", accolade: "500 HR · 3000 hits"),
+        Legend(name: "Todd Helton", pos: .b1, rating: 88, era: "1997–2013", accolade: "5× All-Star"),
+        Legend(name: "Freddie Freeman", pos: .b1, rating: 90, era: "2010–present", accolade: "MVP · Champion"),
+    ]
+
+    static let second: [Legend] = [
+        Legend(name: "Rogers Hornsby", pos: .b2, rating: 99, era: "1915–1937", accolade: "2× MVP · .358 career avg"),
+        Legend(name: "Jackie Robinson", pos: .b2, rating: 97, era: "1947–1956", accolade: "MVP · broke color barrier"),
+        Legend(name: "Joe Morgan", pos: .b2, rating: 96, era: "1963–1984", accolade: "2× MVP · 2× Champion"),
+        Legend(name: "Eddie Collins", pos: .b2, rating: 94, era: "1906–1930", accolade: "MVP · 4× Champion"),
+        Legend(name: "Nap Lajoie", pos: .b2, rating: 94, era: "1896–1916", accolade: "Batting champ · .338 avg"),
+        Legend(name: "Charlie Gehringer", pos: .b2, rating: 92, era: "1924–1942", accolade: "MVP"),
+        Legend(name: "Ryne Sandberg", pos: .b2, rating: 92, era: "1981–1997", accolade: "MVP · 9× Gold Glove"),
+        Legend(name: "Roberto Alomar", pos: .b2, rating: 91, era: "1988–2004", accolade: "10× Gold Glove"),
+        Legend(name: "Craig Biggio", pos: .b2, rating: 90, era: "1988–2007", accolade: "3000 hits · 7× All-Star"),
+        Legend(name: "Jeff Kent", pos: .b2, rating: 90, era: "1992–2008", accolade: "MVP"),
+        Legend(name: "Robinson Canó", pos: .b2, rating: 90, era: "2005–2022", accolade: "8× All-Star"),
+        Legend(name: "Chase Utley", pos: .b2, rating: 89, era: "2003–2018", accolade: "Champion · 6× All-Star"),
+        Legend(name: "Bobby Grich", pos: .b2, rating: 88, era: "1970–1986", accolade: "4× Gold Glove"),
+        Legend(name: "Lou Whitaker", pos: .b2, rating: 88, era: "1977–1995", accolade: "Champion · 5× All-Star"),
+        Legend(name: "José Altuve", pos: .b2, rating: 91, era: "2011–present", accolade: "MVP · Champion"),
+    ]
+
+    static let third: [Legend] = [
+        Legend(name: "Mike Schmidt", pos: .b3, rating: 98, era: "1972–1989", accolade: "3× MVP · Champion"),
+        Legend(name: "George Brett", pos: .b3, rating: 96, era: "1973–1993", accolade: "MVP · .390 season"),
+        Legend(name: "Chipper Jones", pos: .b3, rating: 95, era: "1993–2012", accolade: "MVP · Champion"),
+        Legend(name: "Wade Boggs", pos: .b3, rating: 93, era: "1982–1999", accolade: "5× batting champ"),
+        Legend(name: "Eddie Mathews", pos: .b3, rating: 93, era: "1952–1968", accolade: "512 HR · Champion"),
+        Legend(name: "Brooks Robinson", pos: .b3, rating: 93, era: "1955–1977", accolade: "MVP · 16× Gold Glove"),
+        Legend(name: "Adrián Beltré", pos: .b3, rating: 93, era: "1998–2018", accolade: "5× Gold Glove · 3000 hits"),
+        Legend(name: "Scott Rolen", pos: .b3, rating: 90, era: "1996–2012", accolade: "8× Gold Glove"),
+        Legend(name: "Ron Santo", pos: .b3, rating: 90, era: "1960–1974", accolade: "5× Gold Glove"),
+        Legend(name: "Paul Molitor", pos: .b3, rating: 90, era: "1978–1998", accolade: "3000 hits · Champion"),
+        Legend(name: "Nolan Arenado", pos: .b3, rating: 91, era: "2013–present", accolade: "10× Gold Glove"),
+        Legend(name: "Home Run Baker", pos: .b3, rating: 89, era: "1908–1922", accolade: "4× Champion"),
+        Legend(name: "David Wright", pos: .b3, rating: 88, era: "2004–2018", accolade: "7× All-Star"),
+        Legend(name: "Graig Nettles", pos: .b3, rating: 87, era: "1967–1988", accolade: "2× Champion"),
+        Legend(name: "Matt Chapman", pos: .b3, rating: 87, era: "2017–present", accolade: "3× Gold Glove"),
+    ]
+
+    static let short: [Legend] = [
+        Legend(name: "Honus Wagner", pos: .ss, rating: 99, era: "1897–1917", accolade: "8× batting champ"),
+        Legend(name: "Cal Ripken Jr.", pos: .ss, rating: 97, era: "1981–2001", accolade: "2× MVP · Iron Man streak"),
+        Legend(name: "Derek Jeter", pos: .ss, rating: 96, era: "1995–2014", accolade: "5× Champion · 3000 hits"),
+        Legend(name: "Ernie Banks", pos: .ss, rating: 94, era: "1953–1971", accolade: "2× MVP"),
+        Legend(name: "Ozzie Smith", pos: .ss, rating: 93, era: "1978–1996", accolade: "13× Gold Glove · The Wizard"),
+        Legend(name: "Robin Yount", pos: .ss, rating: 93, era: "1974–1993", accolade: "2× MVP"),
+        Legend(name: "Barry Larkin", pos: .ss, rating: 91, era: "1986–2004", accolade: "MVP · Champion"),
+        Legend(name: "Arky Vaughan", pos: .ss, rating: 91, era: "1932–1948", accolade: ".318 career avg"),
+        Legend(name: "Luke Appling", pos: .ss, rating: 89, era: "1930–1950", accolade: "2× batting champ"),
+        Legend(name: "Pee Wee Reese", pos: .ss, rating: 89, era: "1940–1958", accolade: "Champion · 10× All-Star"),
+        Legend(name: "Alan Trammell", pos: .ss, rating: 89, era: "1977–1996", accolade: "Champion · 4× Gold Glove"),
+        Legend(name: "Francisco Lindor", pos: .ss, rating: 90, era: "2015–present", accolade: "4× Gold Glove"),
+        Legend(name: "Corey Seager", pos: .ss, rating: 89, era: "2015–present", accolade: "2× Champion · 2× WS MVP"),
+        Legend(name: "Xander Bogaerts", pos: .ss, rating: 88, era: "2013–present", accolade: "2× Champion"),
+        Legend(name: "Troy Tulowitzki", pos: .ss, rating: 87, era: "2006–2019", accolade: "2× Gold Glove"),
+    ]
+
+    static let left: [Legend] = [
+        Legend(name: "Ted Williams", pos: .lf, rating: 99, era: "1939–1960", accolade: "2× MVP · Triple Crown ×2"),
+        Legend(name: "Barry Bonds", pos: .lf, rating: 99, era: "1986–2007", accolade: "7× MVP · 762 HR"),
+        Legend(name: "Stan Musial", pos: .lf, rating: 98, era: "1941–1963", accolade: "3× MVP · 3630 hits"),
+        Legend(name: "Rickey Henderson", pos: .lf, rating: 96, era: "1979–2003", accolade: "MVP · all-time SB king"),
+        Legend(name: "Carl Yastrzemski", pos: .lf, rating: 94, era: "1961–1983", accolade: "MVP · Triple Crown"),
+        Legend(name: "Al Simmons", pos: .lf, rating: 92, era: "1924–1944", accolade: "2× batting champ"),
+        Legend(name: "Joe Medwick", pos: .lf, rating: 91, era: "1932–1948", accolade: "Triple Crown · MVP"),
+        Legend(name: "Tim Raines", pos: .lf, rating: 90, era: "1979–2002", accolade: "808 SB · Champion"),
+        Legend(name: "Ralph Kiner", pos: .lf, rating: 89, era: "1946–1955", accolade: "7× HR champ"),
+        Legend(name: "Lou Brock", pos: .lf, rating: 89, era: "1961–1979", accolade: "3000 hits · 938 SB"),
+        Legend(name: "Manny Ramirez", pos: .lf, rating: 91, era: "1993–2011", accolade: "2× Champion · WS MVP"),
+        Legend(name: "Pete Rose", pos: .lf, rating: 90, era: "1963–1986", accolade: "All-time hits leader"),
+        Legend(name: "Billy Williams", pos: .lf, rating: 88, era: "1959–1976", accolade: "6× All-Star"),
+        Legend(name: "Minnie Miñoso", pos: .lf, rating: 87, era: "1949–1980", accolade: "9× All-Star"),
+        Legend(name: "Sherry Magee", pos: .lf, rating: 85, era: "1904–1919", accolade: "Batting champ"),
+    ]
+
+    static let center: [Legend] = [
+        Legend(name: "Willie Mays", pos: .cf, rating: 100, era: "1951–1973", accolade: "2× MVP · The Catch"),
+        Legend(name: "Ty Cobb", pos: .cf, rating: 100, era: "1905–1928", accolade: ".366 career avg · MVP"),
+        Legend(name: "Mickey Mantle", pos: .cf, rating: 98, era: "1951–1968", accolade: "3× MVP · Triple Crown"),
+        Legend(name: "Tris Speaker", pos: .cf, rating: 96, era: "1907–1928", accolade: "MVP · 3× Champion"),
+        Legend(name: "Joe DiMaggio", pos: .cf, rating: 96, era: "1936–1951", accolade: "3× MVP · 56-game streak"),
+        Legend(name: "Ken Griffey Jr.", pos: .cf, rating: 95, era: "1989–2010", accolade: "MVP · 10× Gold Glove"),
+        Legend(name: "Mike Trout", pos: .cf, rating: 96, era: "2011–present", accolade: "3× MVP"),
+        Legend(name: "Duke Snider", pos: .cf, rating: 91, era: "1947–1964", accolade: "Champion · 8× All-Star"),
+        Legend(name: "Kirby Puckett", pos: .cf, rating: 90, era: "1984–1995", accolade: "2× Champion"),
+        Legend(name: "Andre Dawson", pos: .cf, rating: 90, era: "1976–1996", accolade: "MVP"),
+        Legend(name: "Richie Ashburn", pos: .cf, rating: 88, era: "1948–1962", accolade: "2× batting champ"),
+        Legend(name: "Carlos Beltrán", pos: .cf, rating: 90, era: "1998–2017", accolade: "Champion · 3× Gold Glove"),
+        Legend(name: "Andruw Jones", pos: .cf, rating: 89, era: "1996–2012", accolade: "10× Gold Glove"),
+        Legend(name: "Earl Averill", pos: .cf, rating: 87, era: "1929–1941", accolade: "6× All-Star"),
+        Legend(name: "Max Carey", pos: .cf, rating: 86, era: "1910–1929", accolade: "10× SB champ"),
+    ]
+
+    static let right: [Legend] = [
+        Legend(name: "Babe Ruth", pos: .rf, rating: 100, era: "1914–1935", accolade: "MVP · The Sultan of Swat"),
+        Legend(name: "Hank Aaron", pos: .rf, rating: 99, era: "1954–1976", accolade: "MVP · 755 HR"),
+        Legend(name: "Roberto Clemente", pos: .rf, rating: 96, era: "1955–1972", accolade: "MVP · 12× Gold Glove"),
+        Legend(name: "Frank Robinson", pos: .rf, rating: 96, era: "1956–1976", accolade: "2× MVP · Triple Crown"),
+        Legend(name: "Mel Ott", pos: .rf, rating: 93, era: "1926–1947", accolade: "6× HR champ"),
+        Legend(name: "Al Kaline", pos: .rf, rating: 93, era: "1953–1974", accolade: "Champion · 10× Gold Glove"),
+        Legend(name: "Reggie Jackson", pos: .rf, rating: 92, era: "1967–1987", accolade: "MVP · Mr. October"),
+        Legend(name: "Tony Gwynn", pos: .rf, rating: 92, era: "1982–2001", accolade: "8× batting champ"),
+        Legend(name: "Vladimir Guerrero", pos: .rf, rating: 91, era: "1996–2011", accolade: "MVP"),
+        Legend(name: "Dave Winfield", pos: .rf, rating: 90, era: "1973–1995", accolade: "3000 hits · 7× Gold Glove"),
+        Legend(name: "Larry Walker", pos: .rf, rating: 90, era: "1989–2005", accolade: "MVP · batting champ"),
+        Legend(name: "Sammy Sosa", pos: .rf, rating: 89, era: "1989–2007", accolade: "MVP · 609 HR"),
+        Legend(name: "Paul Waner", pos: .rf, rating: 88, era: "1926–1945", accolade: "3× batting champ"),
+        Legend(name: "Harry Heilmann", pos: .rf, rating: 88, era: "1914–1932", accolade: "4× batting champ"),
+        Legend(name: "Ichiro Suzuki", pos: .rf, rating: 90, era: "2001–2019", accolade: "MVP · 3000+ hits"),
+    ]
+
+    static let dh: [Legend] = [
+        Legend(name: "David Ortiz", pos: .dh, rating: 95, era: "1997–2016", accolade: "3× Champion · Big Papi"),
+        Legend(name: "Edgar Martínez", pos: .dh, rating: 93, era: "1987–2004", accolade: "2× batting champ"),
+        Legend(name: "Shohei Ohtani", pos: .dh, rating: 97, era: "2018–present", accolade: "3× MVP"),
+        Legend(name: "Jim Thome", pos: .dh, rating: 91, era: "1991–2012", accolade: "612 HR"),
+        Legend(name: "Frank Howard", pos: .dh, rating: 87, era: "1958–1973", accolade: "2× HR champ"),
+        Legend(name: "Harold Baines", pos: .dh, rating: 86, era: "1980–2001", accolade: "6× All-Star"),
+        Legend(name: "Don Baylor", pos: .dh, rating: 86, era: "1970–1988", accolade: "MVP"),
+        Legend(name: "Hal McRae", pos: .dh, rating: 85, era: "1968–1987", accolade: "Pioneered the DH role"),
+        Legend(name: "Chili Davis", pos: .dh, rating: 85, era: "1981–1999", accolade: "3× Champion"),
+        Legend(name: "Nelson Cruz", pos: .dh, rating: 89, era: "2005–2023", accolade: "7× All-Star"),
+        Legend(name: "J.D. Martinez", pos: .dh, rating: 88, era: "2011–present", accolade: "Champion · HR champ"),
+        Legend(name: "Travis Hafner", pos: .dh, rating: 85, era: "2002–2013", accolade: "3× All-Star"),
+        Legend(name: "Victor Martinez", pos: .dh, rating: 86, era: "2002–2018", accolade: "5× All-Star"),
+        Legend(name: "Kendrys Morales", pos: .dh, rating: 84, era: "2006–2019", accolade: "2× All-Star"),
+        Legend(name: "Billy Butler", pos: .dh, rating: 83, era: "2007–2017", accolade: "All-Star"),
+    ]
+
+    static let startingPitchers: [Legend] = [
+        Legend(name: "Walter Johnson", pos: .sp, rating: 99, era: "1907–1927", accolade: "2× MVP · 417 wins"),
+        Legend(name: "Cy Young", pos: .sp, rating: 99, era: "1890–1911", accolade: "511 career wins"),
+        Legend(name: "Christy Mathewson", pos: .sp, rating: 97, era: "1900–1916", accolade: "373 wins · Champion"),
+        Legend(name: "Randy Johnson", pos: .sp, rating: 97, era: "1988–2009", accolade: "5× Cy Young"),
+        Legend(name: "Greg Maddux", pos: .sp, rating: 97, era: "1986–2008", accolade: "4× Cy Young · Champion"),
+        Legend(name: "Roger Clemens", pos: .sp, rating: 97, era: "1984–2007", accolade: "7× Cy Young"),
+        Legend(name: "Pedro Martínez", pos: .sp, rating: 97, era: "1992–2009", accolade: "3× Cy Young"),
+        Legend(name: "Sandy Koufax", pos: .sp, rating: 96, era: "1955–1966", accolade: "3× Cy Young · 4× Champion"),
+        Legend(name: "Bob Gibson", pos: .sp, rating: 95, era: "1959–1975", accolade: "2× Cy Young · 1.12 ERA season"),
+        Legend(name: "Lefty Grove", pos: .sp, rating: 95, era: "1925–1941", accolade: "MVP · 300 wins"),
+        Legend(name: "Nolan Ryan", pos: .sp, rating: 94, era: "1966–1993", accolade: "7 no-hitters"),
+        Legend(name: "Tom Seaver", pos: .sp, rating: 94, era: "1967–1986", accolade: "3× Cy Young"),
+        Legend(name: "Warren Spahn", pos: .sp, rating: 93, era: "1942–1965", accolade: "363 wins · Champion"),
+        Legend(name: "Bob Feller", pos: .sp, rating: 92, era: "1936–1956", accolade: "3× strikeout champ"),
+        Legend(name: "Justin Verlander", pos: .sp, rating: 93, era: "2005–present", accolade: "3× Cy Young · MVP"),
+    ]
+
+    static let closers: [Legend] = [
+        Legend(name: "Mariano Rivera", pos: .cl, rating: 98, era: "1995–2013", accolade: "5× Champion · Sandman"),
+        Legend(name: "Trevor Hoffman", pos: .cl, rating: 92, era: "1993–2010", accolade: "601 saves"),
+        Legend(name: "Dennis Eckersley", pos: .cl, rating: 92, era: "1975–1998", accolade: "Cy Young · MVP"),
+        Legend(name: "Billy Wagner", pos: .cl, rating: 90, era: "1995–2010", accolade: "422 saves"),
+        Legend(name: "Rollie Fingers", pos: .cl, rating: 90, era: "1968–1985", accolade: "Cy Young · MVP · Champion"),
+        Legend(name: "Goose Gossage", pos: .cl, rating: 89, era: "1972–1994", accolade: "9× All-Star"),
+        Legend(name: "Lee Smith", pos: .cl, rating: 88, era: "1980–1997", accolade: "478 saves"),
+        Legend(name: "Craig Kimbrel", pos: .cl, rating: 88, era: "2010–present", accolade: "Rookie of the Year"),
+        Legend(name: "Bruce Sutter", pos: .cl, rating: 87, era: "1976–1988", accolade: "Cy Young"),
+        Legend(name: "Francisco Rodríguez", pos: .cl, rating: 87, era: "2002–2017", accolade: "62 saves in a season"),
+        Legend(name: "Kenley Jansen", pos: .cl, rating: 87, era: "2010–present", accolade: "Champion · 400+ saves"),
+        Legend(name: "Aroldis Chapman", pos: .cl, rating: 87, era: "2010–present", accolade: "105 mph fastball"),
+        Legend(name: "John Franco", pos: .cl, rating: 85, era: "1984–2005", accolade: "424 saves"),
+        Legend(name: "Jonathan Papelbon", pos: .cl, rating: 85, era: "2005–2016", accolade: "Champion · 368 saves"),
+        Legend(name: "José Valverde", pos: .cl, rating: 83, era: "2003–2014", accolade: "Perfect save season"),
+    ]
+}
